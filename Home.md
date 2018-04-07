@@ -1,13 +1,13 @@
-David, Triin, Marta, Daniel, Yan
+## David, Triin, Marta, Daniel, Yan
 
+E-tegu is a mobile app for the participatory budget projects around Estonia developed for the  E-governance Academy. The primary target is Viljandi but this is a  unified solution which might be redistributed around the country. During the  design process of persona and scenario creation we came up with a set of functionalities of the app.
+Here it is possible to see the working process https://edemocracytlu.wordpress.com/
 
-We are developing a mobile app for the participatory budget projects around Estonia together with E-governance Academy. The primary target is Viljandi but we need to come up with a unified solution which can be redistributed around the country. At the moment we are in a design process of persona and scenario creation to come up with a set of functionalities of the app. Here it is possible to see what we have done so far https://edemocracytlu.wordpress.com/2018/02/02/user-personas/
-
-There are a few European projects that we found to see how they are developed.
-•https://www.kansalaisaloite.fi/fi
-•https://www.kuntalaisaloite.fi/fi
-•https://voorjebuurt.nl/en/
-
+There are a few European projects which serve the same or similar purpose as E-tegu
+* https://www.kansalaisaloite.fi/fi
+* https://www.kuntalaisaloite.fi/fi
+* https://voorjebuurt.nl/en/
+* https://grajdanite.bg/home
 
 What kind of data needs to be collected by the application and what kind of user input would be required?
 •Select a proposed project and vote
