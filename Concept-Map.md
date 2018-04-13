@@ -1,0 +1,1 @@
+![](https://edemocracytlu.files.wordpress.com/2018/02/concept_map_2_0.jpg?w=809)
